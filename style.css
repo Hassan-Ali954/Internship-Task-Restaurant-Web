@@ -1,13 +1,14 @@
-/* First Design System  */
+
+/* Design System */
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
 
-:root{
-    /* Added Three Main Colors  */
+:root {
+    /* Main Colors */
     --primary: #173F35;
     --accent: #D6A85F;
     --neutral: #F7F5EF;
 
-     /* Typography */
+    /* Typography */
     --font-family: 'Poppins', sans-serif;
 
     --h1-size: 56px;
@@ -15,86 +16,88 @@
     --h3-size: 22px;
     --body-size: 16px;
 
-    /* Consistent Spacing */
+    /* Spacing */
     --section-padding: 80px 8%;
     --element-gap: 24px;
-
-
 }
+
 /* Global Styling */
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-html{
+html {
     scroll-behavior: smooth;
 }
 
-body{
+body {
     font-family: var(--font-family);
     font-size: var(--body-size);
     line-height: 1.7;
-
     background-color: var(--neutral);
     color: var(--primary);
 }
 
 /* Header & Navigation */
-
-header{
+header {
     background-color: var(--primary);
     padding: 20px 8%;
     border-bottom: 2px solid var(--accent);
 }
 
-nav{
+nav {
     display: flex;
-    justify-content: space-between;
+    justify-content: flex-end;
     align-items: center;
-    gap: var(--element-gap);
+    gap: 28px;
+    flex-wrap: wrap;
 }
 
-nav h2{
+nav h2 {
     color: var(--accent);
     font-size: var(--h2-size);
     font-weight: 700;
+    margin-right: auto;
 }
 
-nav a{
+nav a {
     color: var(--neutral);
     text-decoration: none;
     font-size: 14px;
     font-weight: 500;
-    margin-left: 20px ;
     padding: 8px 0;
     transition: color 0.3s ease;
-
 }
 
-nav a:hover{
+nav a:hover {
     color: var(--accent);
 }
 
-/* Hero Section  */
-#home{
+nav a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 5px;
+}
+
+/* Hero Section */
+#home {
     position: relative;
     isolation: isolate;
     min-height: 82vh;
     padding: var(--section-padding);
+
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: flex-start;
+
     background-color: var(--primary);
     overflow: hidden;
-
 }
 
-/* Next Hero Image Styling  */
-
-.hero-bg{
+/* Hero Background Image */
+.hero-bg {
     position: absolute;
     inset: 0;
     width: 100%;
@@ -104,22 +107,25 @@ nav a:hover{
     z-index: -2;
 }
 
-/* Image Overlay  */
-#home::before{
+/* Image Overlay */
+#home::before {
     content: "";
     position: absolute;
     inset: 0;
-    background: linear-gradient(90deg,
-     rgba(23, 63, 53, 0.96) 0%,
-     rgba(23, 63, 53, 0.85) 45%,
-     rgba(23, 63, 53, 0.25) 100%
+
+    background: linear-gradient(
+        90deg,
+        rgba(23, 63, 53, 0.96) 0%,
+        rgba(23, 63, 53, 0.85) 45%,
+        rgba(23, 63, 53, 0.25) 100%
     );
+
     z-index: -1;
 }
 
-#home h1{
+/* Hero Heading */
+#home h1 {
     position: relative;
-    z-index: 1;
     color: var(--neutral);
     font-size: var(--h1-size);
     font-weight: 800;
@@ -128,9 +134,9 @@ nav a:hover{
     margin-bottom: var(--element-gap);
 }
 
-#home p{
+/* Hero Paragraph */
+#home p {
     position: relative;
-    z-index: 1;
     color: var(--neutral);
     font-size: var(--body-size);
     line-height: 1.8;
@@ -138,73 +144,100 @@ nav a:hover{
     margin-bottom: 32px;
 }
 
-#home button{
+/* Hero Button */
+#home button {
     position: relative;
-    z-index: 1;
     background-color: var(--accent);
     color: var(--primary);
     border: 2px solid var(--accent);
     border-radius: 5px;
+
     padding: 14px 30px;
     font-family: var(--font-family);
     font-size: var(--body-size);
     font-weight: 600;
+
     cursor: pointer;
-    transition: background-color 0.3s ease;
+    transition: all 0.3s ease;
 }
 
-#home button:hover{
+#home button:hover {
     background-color: var(--neutral);
     border-color: var(--neutral);
     color: var(--primary);
 }
 
-/* Responsive Design css  */
-@media (max-width:768px)
-    {
-    header{
+/* Tablet & Mobile Responsive Design */
+@media (max-width: 786px) {
+
+    header {
         padding: 18px 5%;
     }
-    nav{
+
+    nav {
         justify-content: center;
-        flex-wrap: wrap;
-        gap: 12px;
+        gap: 12px 22px;
     }
-    nav h2{
+
+    nav h2 {
         width: 100%;
         text-align: center;
-        font-size: 13px;
-        }
-    nav a{
-        margin: 4px 8px;
         font-size: 26px;
+        margin-right: 0;
     }
-    #home{
+
+    nav a {
+        font-size: 13px;
+    }
+
+    #home {
         min-height: 75vh;
         padding: 60px 7%;
     }
-    .hero-bg{
+
+    .hero-bg {
         object-position: 65% center;
     }
-    #home h1{
+
+    #home h1 {
         font-size: 40px;
     }
-    #home p{
+
+    #home p {
         font-size: 15px;
     }
-
 }
+
+/* Small Mobile Responsive Design */
 @media (max-width: 400px) {
+
+    header {
+        padding: 16px 5%;
+    }
+
+    nav {
+        gap: 10px 16px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
     #home {
         min-height: 70vh;
         padding: 50px 6%;
     }
-    #home h1{
+
+    #home h1 {
         font-size: 35px;
     }
-    #home button{
+
+    #home p {
+        font-size: 14px;
+    }
+
+    #home button {
         padding: 12px 22px;
         font-size: 14px;
-
     }
 }
