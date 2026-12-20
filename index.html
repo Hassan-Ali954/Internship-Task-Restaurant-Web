@@ -1,93 +1,242 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Urban Bites Restaurant</title>
-    <link rel="stylesheet" href="style.css">
+
+    <title>Urban Bites | Delicious Food</title>
+
+    <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
-    <!-- First, create a header with a nav element, an h2 heading, and anchor tags with href links. -->
+    <!-- Header & Navigation -->
     <header>
         <nav>
+
             <h2>Urban Bites</h2>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#menu">Menu</a>
-            <a href="#hours">Opening Hours</a>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#menu">Menu</a>
+                <a href="#hours">Opening Hours</a>
+            </div>
+
         </nav>
     </header>
 
-    <!-- Second, create the main section with the id "home", an h1 heading, a paragraph, and a button. -->
 
+    <!-- Main Content -->
     <main>
+
+        <!-- Hero Section -->
         <section id="home">
-           <img src="hero-food.jpg" alt="Urban Bites delicious burger" class="hero-bg">
-           <h1>Welcome to Urban Bites</h1>
+
+            <img
+                src="images/hero-food.jpg"
+                alt="Delicious Urban Bites food"
+                class="hero-bg"
+            >
+
+            <h1>Welcome to Urban Bites</h1>
+
             <p>
-                Experience delicious food made with fresh ingredients and passion.
+                Experience delicious food made with fresh
+                ingredients and passion.
             </p>
-            <button type="button">Explore Our Menu</button>
+
+            <a href="#menu" class="menu-btn">
+                Explore Our Menu
+            </a>
+
         </section>
 
-        <!-- Third, create the About section with the id "about", an h2 heading, and a paragraph. -->
 
+        <!-- About Section -->
         <section id="about">
-            <h2>About Urban Bites</h2>
+
+            <h2>About Us</h2>
+
             <p>
-                Urban Bites is dedicated to serving delicious meals.
-                We believe in fresh ingredients,
-                quality food and excellent service.
+                At Urban Bites, we believe great food brings
+                people together. We prepare delicious meals
+                using fresh ingredients, quality products,
+                and a passion for excellent taste.
             </p>
+
         </section>
 
-        <!-- In this parent section, create multiple child sections. The first section has the id "menu", an h2 heading, and menu items with descriptions and prices. -->
 
+        <!-- Menu Section -->
         <section id="menu">
-            <h2>Our Menu Highlights</h2>
 
-            <!-- In this child section, add an h3 heading, paragraphs, and a price. -->
+            <h2>Our Menu</h2>
 
-            <section>
-                <h3>Classic Burger</h3>
-                <p>A delicious burger with fresh vegetables and cheese.</p>
-                <p>Price: $9</p>
-            </section>
+            <div class="menu-container">
 
-            <!-- In this child section, add an h3 heading, paragraphs, and a price. -->
+                <!-- Menu Item 1 -->
+                <article class="menu-card">
 
-            <section>
-                <h3>Italian Pizza</h3>
-                <p>Fresh pizza topped with cheese and vegetables.</p>
-                <p>Price: $13</p>
-            </section>
+                    <div class="menu-image">
+                        <img
+                            src="images/classic-burger-with-fries-and-ketchup.webp"
+                            alt="Classic Burger"
+                        >
+                    </div>
 
-            <!-- In this child section, add an h3 heading, paragraphs, and a price. -->
+                    <h3>Classic Burger</h3>
 
-            <section>
-                <h3>Chocolate Cake</h3>
-                <p>A sweet dessert made for chocolate lovers.</p>
-                <p>Price: $6</p>
-            </section>
+                    <p>
+                        Juicy beef patty with fresh lettuce,
+                        cheese, and our special sauce.
+                    </p>
+
+                    <p class="price">Rs. 1,200</p>
+
+                </article>
+
+
+                <!-- Menu Item 2 -->
+                <article class="menu-card">
+
+                    <div class="menu-image">
+                        <img
+                            src="images/stretchy-pepperoni-pizza-delight.webp"
+                            alt="Italian Pizza"
+                        >
+                    </div>
+
+                    <h3>Italian Pizza</h3>
+
+                    <p>
+                        Freshly baked pizza topped with
+                        mozzarella cheese and delicious herbs.
+                    </p>
+
+                    <p class="price">Rs. 1,800</p>
+
+                </article>
+
+
+                <!-- Menu Item 3 -->
+                <article class="menu-card">
+
+                    <div class="menu-image">
+                        <img
+                            src="images/decadent-chocolate-cake-slice.webp"
+                            alt="Chocolate Cake"
+                        >
+                    </div>
+
+                    <h3>Chocolate Cake</h3>
+
+                    <p>
+                        Soft and rich chocolate cake
+                        with smooth chocolate frosting.
+                    </p>
+
+                    <p class="price">Rs. 800</p>
+
+                </article>
+
+
+                <!-- Menu Item 4 -->
+                <article class="menu-card">
+
+                    <div class="menu-image">
+                        <img
+                            src="images/crispy-zinger-burger-feast.webp"
+                            alt="Zinger Burger"
+                        >
+                    </div>
+
+                    <h3>Zinger Burger</h3>
+
+                    <p>
+                        Crispy chicken fillet with fresh
+                        vegetables and creamy mayonnaise.
+                    </p>
+
+                    <p class="price">Rs. 950</p>
+
+                </article>
+
+
+                <!-- Menu Item 5 -->
+                <article class="menu-card">
+
+                    <div class="menu-image">
+                        <img
+                            src="images/rustic-chicken-biryani-feast.webp"
+                            alt="Chicken Biryani"
+                        >
+                    </div>
+
+                    <h3>Chicken Biryani</h3>
+
+                    <p>
+                        Aromatic basmati rice cooked
+                        with spicy chicken and special herbs.
+                    </p>
+
+                    <p class="price">Rs. 650</p>
+
+                </article>
+
+
+                <!-- Menu Item 6 -->
+                <article class="menu-card">
+
+                    <div class="menu-image">
+                        <img
+                            src="images/grilled-chicken-cheese-sandwich-stack.webp"
+                            alt="Grilled Sandwich"
+                        >
+                    </div>
+
+                    <h3>Grilled Sandwich</h3>
+
+                    <p>
+                        Toasted sandwich filled with
+                        fresh vegetables, cheese, and chicken.
+                    </p>
+
+                    <p class="price">Rs. 750</p>
+
+                </article>
+
+            </div>
+
         </section>
 
-        <!-- In this section, use the id "hours", an h2 heading, and paragraphs to display the opening hours. -->
 
+        <!-- Opening Hours Section -->
         <section id="hours">
+
             <h2>Opening Hours</h2>
+
             <p>Monday - Friday: 10:00 AM - 10:00 PM</p>
+
             <p>Saturday - Sunday: 11:00 AM - 11:00 PM</p>
+
         </section>
 
     </main>
 
-    <!-- Finally, create the footer with a paragraph. -->
 
+    <!-- Footer -->
     <footer>
-        <p>© 2026 Urban Bites Restaurant. All rights reserved.</p>
+
+        <p>
+            &copy; 2026 Urban Bites. All Rights Reserved.
+        </p>
+
     </footer>
 
 </body>
+
 </html>
