@@ -1,14 +1,22 @@
 
 /* =========================================
-   DESIGN SYSTEM
+   URBAN BITES
+   COMPLETE RESPONSIVE STYLESHEET
+========================================= */
+
+
+/* =========================================
+   1. DESIGN SYSTEM
 ========================================= */
 
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap');
 
 :root {
+
     --primary: #173F35;
     --accent: #D6A85F;
     --neutral: #F7F5EF;
+    --white: #FFFFFF;
 
     --font-family: 'Poppins', sans-serif;
 
@@ -19,11 +27,20 @@
 
     --section-padding: 80px 8%;
     --element-gap: 24px;
+
+    --border-radius: 10px;
+
+    --shadow:
+        0 4px 15px rgba(23, 63, 53, 0.08);
+
+    --shadow-hover:
+        0 8px 22px rgba(23, 63, 53, 0.14);
+
 }
 
 
 /* =========================================
-   GLOBAL STYLING
+   2. GLOBAL STYLING
 ========================================= */
 
 * {
@@ -34,6 +51,7 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 20px;
 }
 
 body {
@@ -43,6 +61,7 @@ body {
     line-height: 1.7;
     background-color: var(--neutral);
     color: var(--primary);
+    overflow-x: hidden;
 }
 
 img {
@@ -50,9 +69,18 @@ img {
     display: block;
 }
 
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 5px;
+}
+
 
 /* =========================================
-   HEADER & NAVIGATION
+   3. HEADER & NAVIGATION
 ========================================= */
 
 header {
@@ -72,6 +100,7 @@ nav h2 {
     color: var(--accent);
     font-size: var(--h2-size);
     font-weight: 700;
+    white-space: nowrap;
 }
 
 .nav-links {
@@ -100,12 +129,13 @@ nav h2 {
 
 
 /* =========================================
-   HERO SECTION
+   4. HERO SECTION
 ========================================= */
 
 #home {
     position: relative;
     isolation: isolate;
+
     min-height: 80vh;
     padding: var(--section-padding);
 
@@ -121,15 +151,19 @@ nav h2 {
 .hero-bg {
     position: absolute;
     inset: 0;
+
     width: 100%;
     height: 100%;
+
     object-fit: cover;
     object-position: center;
+
     z-index: -2;
 }
 
 #home::before {
     content: "";
+
     position: absolute;
     inset: 0;
 
@@ -146,19 +180,26 @@ nav h2 {
 
 #home h1 {
     color: var(--neutral);
+
     font-size: var(--h1-size);
     font-weight: 800;
     line-height: 1.2;
+
     max-width: 750px;
+
     margin-bottom: var(--element-gap);
+
     overflow-wrap: break-word;
 }
 
 #home p {
     color: var(--neutral);
+
     font-size: var(--body-size);
     line-height: 1.8;
+
     max-width: 500px;
+
     margin-bottom: 32px;
 }
 
@@ -182,6 +223,7 @@ nav h2 {
 
     text-decoration: none;
     cursor: pointer;
+
     transition: all 0.3s ease;
 }
 
@@ -191,9 +233,14 @@ nav h2 {
     color: var(--primary);
 }
 
+#home .menu-btn:focus-visible {
+    outline: 3px solid var(--neutral);
+    outline-offset: 4px;
+}
+
 
 /* =========================================
-   ABOUT SECTION
+   5. ABOUT SECTION
 ========================================= */
 
 #about {
@@ -214,7 +261,7 @@ nav h2 {
 
 
 /* =========================================
-   MENU SECTION
+   6. MENU SECTION
 ========================================= */
 
 #menu {
@@ -230,20 +277,26 @@ nav h2 {
 
 .menu-container {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
     gap: var(--element-gap);
+
     align-items: stretch;
 }
 
 
 /* =========================================
-   MENU CARDS
+   7. MENU CARDS
 ========================================= */
 
 .menu-card {
-    background-color: #FFFFFF;
+    background-color: var(--white);
+
     border: 1px solid rgba(23, 63, 53, 0.12);
-    border-radius: 10px;
+    border-radius: var(--border-radius);
+
     padding: 20px;
 
     display: flex;
@@ -252,49 +305,56 @@ nav h2 {
 
     min-width: 0;
 
-    box-shadow: 0 4px 15px rgba(23, 63, 53, 0.08);
+    box-shadow: var(--shadow);
 
-    transition: transform 0.3s ease,
-                box-shadow 0.3s ease;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
 }
 
 .menu-card:hover {
     transform: translateY(-5px);
-    box-shadow: 0 8px 22px rgba(23, 63, 53, 0.14);
+    box-shadow: var(--shadow-hover);
 }
 
 
 /* =========================================
-   MENU IMAGES
+   8. MENU IMAGES
 ========================================= */
 
 .menu-card .menu-image {
     position: relative;
+
     width: 100%;
     height: 220px;
 
     overflow: hidden;
+
     border-radius: 8px;
+
     margin-bottom: 18px;
 }
 
 .menu-card .menu-image img {
     width: 100%;
     height: 100%;
+
     object-fit: cover;
     object-position: center;
+
     transition: transform 0.4s ease;
 }
 
 .menu-image::after {
     content: "";
+
     position: absolute;
     inset: 0;
 
     background: linear-gradient(
         180deg,
         rgba(23, 63, 53, 0.05) 0%,
-        rgba(23, 63, 53, 0.75) 100%
+        rgba(23, 63, 53, 0.35) 100%
     );
 
     pointer-events: none;
@@ -306,7 +366,7 @@ nav h2 {
 
 
 /* =========================================
-   MENU CONTENT
+   9. MENU CONTENT
 ========================================= */
 
 .menu-card h3 {
@@ -325,13 +385,14 @@ nav h2 {
     padding-top: 20px;
 
     color: var(--primary);
+
     font-weight: 700;
     font-size: 18px;
 }
 
 
 /* =========================================
-   OPENING HOURS
+   10. OPENING HOURS
 ========================================= */
 
 #hours {
@@ -350,27 +411,74 @@ nav h2 {
 
 
 /* =========================================
-   FOOTER
+   11. PROFESSIONAL FOOTER
 ========================================= */
 
 footer {
     background-color: var(--primary);
     color: var(--neutral);
-    text-align: center;
-    padding: 25px 8%;
+
+    padding: 55px 8% 20px;
 }
 
-footer p {
+.footer-container {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 35px;
+
+    padding-bottom: 35px;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    gap: 10px;
+}
+
+.footer-column h2 {
+    color: var(--accent);
+    font-size: 26px;
+    margin-bottom: 5px;
+}
+
+.footer-column h3 {
+    color: var(--accent);
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.footer-column p {
     font-size: 14px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(247, 245, 239, 0.2);
+
+    padding-top: 20px;
+
+    text-align: center;
+}
+
+.footer-bottom p {
+    font-size: 13px;
 }
 
 
 /* =========================================
-   TABLET RESPONSIVE
+   12. TABLET RESPONSIVE
    Maximum Width: 768px
-======================== */
+========================================= */
 
 @media screen and (max-width: 768px) {
+
+    /* Header */
 
     header {
         padding: 18px 5%;
@@ -392,6 +500,9 @@ footer p {
         gap: 12px 24px;
     }
 
+
+    /* Hero */
+
     #home {
         min-height: 65vh;
         padding: 60px 5%;
@@ -406,8 +517,13 @@ footer p {
         max-width: 450px;
     }
 
+
+    /* Menu */
+
     .menu-container {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
         gap: 20px;
     }
 
@@ -419,6 +535,9 @@ footer p {
     .menu-card .menu-image {
         height: 200px;
     }
+
+
+    /* Sections */
 
     #about,
     #menu,
@@ -432,18 +551,31 @@ footer p {
         font-size: 30px;
     }
 
+
+    /* Footer */
+
     footer {
-        padding: 25px 5%;
+        padding: 40px 5% 20px;
     }
+
+    .footer-container {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 30px;
+    }
+
 }
 
 
-/* ==========================
-   MOBILE RESPONSIVE
+/* =========================================
+   13. MOBILE RESPONSIVE
    Maximum Width: 480px
-============== */
+========================================= */
 
 @media screen and (max-width: 480px) {
+
+    /* Header */
 
     header {
         padding: 16px 5%;
@@ -461,20 +593,30 @@ footer p {
 
     .nav-links {
         width: 100%;
+
         display: flex;
-        flex-direction: column;
+        flex-direction: row;
+        flex-wrap: wrap;
+
         align-items: center;
-        gap: 4px;
+        justify-content: center;
+
+        gap: 5px 12px;
     }
 
     .nav-links a {
         min-height: 44px;
-        padding: 8px 12px;
+        padding: 8px 10px;
 
         display: flex;
         align-items: center;
         justify-content: center;
+
+        font-size: 13px;
     }
+
+
+    /* Hero */
 
     #home {
         min-height: 60vh;
@@ -483,6 +625,14 @@ footer p {
 
     .hero-bg {
         object-position: center;
+    }
+
+    #home::before {
+        background: linear-gradient(
+            90deg,
+            rgba(23, 63, 53, 0.92),
+            rgba(23, 63, 53, 0.60)
+        );
     }
 
     #home h1 {
@@ -501,8 +651,13 @@ footer p {
         font-size: 14px;
     }
 
+
+    /* Menu */
+
     .menu-container {
-        grid-template-columns: minmax(0, 1fr);
+        grid-template-columns:
+            minmax(0, 1fr);
+
         gap: 22px;
     }
 
@@ -526,6 +681,9 @@ footer p {
         font-size: 17px;
     }
 
+
+    /* Sections */
+
     #about,
     #menu,
     #hours {
@@ -544,12 +702,78 @@ footer p {
         line-height: 1.7;
     }
 
+
+    /* Footer */
+
     footer {
-        padding: 20px 5%;
+        padding: 35px 5% 18px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .footer-column {
+        align-items: center;
         text-align: center;
     }
 
-    footer p {
+    .footer-column h2 {
+        font-size: 23px;
+    }
+
+    .footer-column h3 {
+        font-size: 18px;
+    }
+
+    .footer-column p {
         font-size: 13px;
     }
+
+    .footer-bottom p {
+        font-size: 12px;
+    }
+
+}
+
+
+/* =========================================
+   14. SMALL MOBILE DEVICES
+   Maximum Width: 360px
+========================================= */
+
+@media screen and (max-width: 360px) {
+
+    nav h2 {
+        font-size: 23px;
+    }
+
+    .nav-links {
+        gap: 3px 8px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+        padding: 7px;
+    }
+
+    #home h1 {
+        font-size: 28px;
+    }
+
+    #home p {
+        font-size: 14px;
+    }
+
+    #menu h2,
+    #about h2,
+    #hours h2 {
+        font-size: 23px;
+    }
+
+    .menu-card .menu-image {
+        height: 160px;
+    }
+
 }
