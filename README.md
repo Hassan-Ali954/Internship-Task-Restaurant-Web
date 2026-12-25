@@ -30,7 +30,7 @@ Urban-Bites/
 │   └── style.css
 │
 └── images/
-    ├── hero-food.jpg
+    ├── hero-food.webp
     ├── classic-burger-with-fries-and-ketchup.webp
     ├── stretchy-pepperoni-pizza-delight.webp
     ├── decadent-chocolate-cake-slice.webp
