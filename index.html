@@ -78,14 +78,57 @@
 
             <h2>Our Menu</h2>
 
+            <!-- Menu Category Filter Buttons -->
+            <div class="menu-filters" role="group" aria-label="Filter menu by category">
+
+                <button
+                    type="button"
+                    class="filter-btn active"
+                    data-filter="all"
+                    aria-pressed="true"
+                >
+                    All
+                </button>
+
+                <button
+                    type="button"
+                    class="filter-btn"
+                    data-filter="starters"
+                    aria-pressed="false"
+                >
+                    Starters
+                </button>
+
+                <button
+                    type="button"
+                    class="filter-btn"
+                    data-filter="mains"
+                    aria-pressed="false"
+                >
+                    Mains
+                </button>
+
+                <button
+                    type="button"
+                    class="filter-btn"
+                    data-filter="desserts"
+                    aria-pressed="false"
+                >
+                    Desserts
+                </button>
+
+            </div>
+
+
+            <!-- Menu Cards Container -->
             <div class="menu-container">
 
-                <!-- Menu Item 1 -->
-                <article class="menu-card">
+                <!-- Menu Item 1: Classic Burger -->
+                <article class="menu-card" data-category="mains">
 
                     <div class="menu-image">
                         <img
-                            src="classic-burger-with-fries-and-ketchup.webp"
+                            src="classic-burger.webp"
                             alt="Classic Burger"
                             loading="lazy"
                         >
@@ -103,8 +146,8 @@
                 </article>
 
 
-                <!-- Menu Item 2 -->
-                <article class="menu-card">
+                <!-- Menu Item 2: Italian Pizza -->
+                <article class="menu-card" data-category="mains">
 
                     <div class="menu-image">
                         <img
@@ -126,8 +169,8 @@
                 </article>
 
 
-                <!-- Menu Item 3 -->
-                <article class="menu-card">
+                <!-- Menu Item 3: Chocolate Cake -->
+                <article class="menu-card" data-category="desserts">
 
                     <div class="menu-image">
                         <img
@@ -149,8 +192,8 @@
                 </article>
 
 
-                <!-- Menu Item 4 -->
-                <article class="menu-card">
+                <!-- Menu Item 4: Zinger Burger -->
+                <article class="menu-card" data-category="mains">
 
                     <div class="menu-image">
                         <img
@@ -172,8 +215,8 @@
                 </article>
 
 
-                <!-- Menu Item 5 -->
-                <article class="menu-card">
+                <!-- Menu Item 5: Chicken Biryani -->
+                <article class="menu-card" data-category="mains">
 
                     <div class="menu-image">
                         <img
@@ -195,8 +238,8 @@
                 </article>
 
 
-                <!-- Menu Item 6 -->
-                <article class="menu-card">
+                <!-- Menu Item 6: Grilled Sandwich -->
+                <article class="menu-card" data-category="starters">
 
                     <div class="menu-image">
                         <img
@@ -295,6 +338,10 @@
         </div>
 
     </footer>
+
+
+    <!-- JavaScript File -->
+    <script src="main.js" defer></script>
 
 </body>
 </html>
