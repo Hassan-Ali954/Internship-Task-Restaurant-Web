@@ -272,8 +272,80 @@ nav h2 {
 #menu h2 {
     font-size: var(--h2-size);
     text-align: center;
+    margin-bottom: 25px;
+}
+
+
+/* =========================================
+   7. MENU CATEGORY FILTER BUTTONS
+========================================= */
+
+.menu-filters {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 12px;
+
     margin-bottom: 40px;
 }
+
+.filter-btn {
+    background-color: var(--white);
+    color: var(--primary);
+
+    border: 2px solid var(--primary);
+    border-radius: 30px;
+
+    padding: 10px 24px;
+    min-height: 44px;
+
+    font-family: var(--font-family);
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease,
+        border-color 0.3s ease,
+        transform 0.3s ease;
+}
+
+
+/* Button Hover */
+
+.filter-btn:hover {
+    background-color: var(--primary);
+    color: var(--white);
+
+    transform: translateY(-2px);
+}
+
+
+/* Active Button */
+
+.filter-btn.active {
+    background-color: var(--primary);
+    color: var(--accent);
+
+    border-color: var(--accent);
+}
+
+
+/* Keyboard Focus */
+
+.filter-btn:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 4px;
+}
+
+
+/* =========================================
+   8. MENU GRID
+========================================= */
 
 .menu-container {
     display: grid;
@@ -288,7 +360,7 @@ nav h2 {
 
 
 /* =========================================
-   7. MENU CARDS
+   9. MENU CARDS
 ========================================= */
 
 .menu-card {
@@ -317,9 +389,15 @@ nav h2 {
     box-shadow: var(--shadow-hover);
 }
 
+/* Hide menu cards when a category filter is selected */
+.menu-card[hidden] {
+    display: none;
+}
+
+
 
 /* =========================================
-   8. MENU IMAGES
+   10. MENU IMAGES
 ========================================= */
 
 .menu-card .menu-image {
@@ -366,7 +444,7 @@ nav h2 {
 
 
 /* =========================================
-   9. MENU CONTENT
+   11. MENU CONTENT
 ========================================= */
 
 .menu-card h3 {
@@ -392,7 +470,7 @@ nav h2 {
 
 
 /* =========================================
-   10. OPENING HOURS
+   12. OPENING HOURS
 ========================================= */
 
 #hours {
@@ -411,7 +489,7 @@ nav h2 {
 
 
 /* =========================================
-   11. PROFESSIONAL FOOTER
+   13. PROFESSIONAL FOOTER
 ========================================= */
 
 footer {
@@ -472,7 +550,7 @@ footer {
 
 
 /* =========================================
-   12. TABLET RESPONSIVE
+   14. TABLET RESPONSIVE
    Maximum Width: 768px
 ========================================= */
 
@@ -552,6 +630,18 @@ footer {
     }
 
 
+    /* Filter Buttons */
+
+    .menu-filters {
+        gap: 10px;
+    }
+
+    .filter-btn {
+        padding: 9px 20px;
+        font-size: 13px;
+    }
+
+
     /* Footer */
 
     footer {
@@ -569,7 +659,7 @@ footer {
 
 
 /* =========================================
-   13. MOBILE RESPONSIVE
+   15. MOBILE RESPONSIVE
    Maximum Width: 480px
 ========================================= */
 
@@ -682,6 +772,20 @@ footer {
     }
 
 
+    /* Category Buttons */
+
+    .menu-filters {
+        gap: 8px;
+        margin-bottom: 30px;
+    }
+
+    .filter-btn {
+        padding: 9px 15px;
+        min-height: 42px;
+        font-size: 12px;
+    }
+
+
     /* Sections */
 
     #about,
@@ -739,7 +843,7 @@ footer {
 
 
 /* =========================================
-   14. SMALL MOBILE DEVICES
+   16. SMALL MOBILE DEVICES
    Maximum Width: 360px
 ========================================= */
 
@@ -774,6 +878,11 @@ footer {
 
     .menu-card .menu-image {
         height: 160px;
+    }
+
+    .filter-btn {
+        padding: 8px 12px;
+        font-size: 11px;
     }
 
 }
