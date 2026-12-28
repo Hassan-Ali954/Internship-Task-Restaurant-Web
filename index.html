@@ -6,7 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Urban Bites serves delicious food made with fresh ingredients. Explore our menu and opening hours.">
+    <meta name="description" content="Urban Bites serves delicious food made with fresh ingredients. Explore our menu, opening hours, and book a table.">
 
     <title>Urban Bites | Delicious Food</title>
 
@@ -26,6 +26,7 @@
                 <a href="#about">About</a>
                 <a href="#menu">Menu</a>
                 <a href="#hours">Opening Hours</a>
+                <a href="#booking">Book a Table</a>
             </div>
 
         </nav>
@@ -128,7 +129,7 @@
 
                     <div class="menu-image">
                         <img
-                            src="classic-burger-with-fries-and-ketchup.webp"
+                            src="classic-burger.webp"
                             alt="Classic Burger"
                             loading="lazy"
                         >
@@ -273,6 +274,121 @@
             <p>Monday - Friday: 10:00 AM - 10:00 PM</p>
 
             <p>Saturday - Sunday: 11:00 AM - 11:00 PM</p>
+
+        </section>
+
+
+        <!-- Book a Table Section -->
+        <section id="booking">
+
+            <h2>Book a Table</h2>
+
+            <p>Reserve your table at Urban Bites.</p>
+
+            <form id="bookingForm" novalidate>
+
+                <!-- Full Name -->
+                <div class="form-group">
+
+                    <label for="name">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your full name"
+                        aria-describedby="nameError"
+                    >
+
+                    <small class="error" id="nameError"></small>
+
+                </div>
+
+
+                <!-- Phone Number -->
+                <div class="form-group">
+
+                    <label for="phone">Phone Number</label>
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="03XXXXXXXXX"
+                        aria-describedby="phoneError"
+                    >
+
+                    <small class="error" id="phoneError"></small>
+
+                </div>
+
+
+                <!-- Booking Date -->
+                <div class="form-group">
+
+                    <label for="date">Booking Date</label>
+
+                    <input
+                        type="date"
+                        id="date"
+                        name="date"
+                        aria-describedby="dateError"
+                    >
+
+                    <small class="error" id="dateError"></small>
+
+                </div>
+
+
+                <!-- Number of Guests -->
+                <div class="form-group">
+
+                    <label for="guests">Number of Guests</label>
+
+                    <input
+                        type="number"
+                        id="guests"
+                        name="guests"
+                        min="1"
+                        max="12"
+                        step="1"
+                        placeholder="Enter 1-12 guests"
+                        aria-describedby="guestsError"
+                    >
+
+                    <small class="error" id="guestsError"></small>
+
+                </div>
+
+
+                <!-- Optional Note -->
+                <div class="form-group">
+
+                    <label for="note">Additional Note (Optional)</label>
+
+                    <textarea
+                        id="note"
+                        name="note"
+                        placeholder="Any special requests?"
+                    ></textarea>
+
+                </div>
+
+
+                <!-- Submit Button -->
+                <button type="submit">
+                    Book a Table
+                </button>
+
+
+                <!-- Booking Confirmation -->
+                <p
+                    id="successMessage"
+                    role="status"
+                    aria-live="polite"
+                ></p>
+
+            </form>
 
         </section>
 
